@@ -109,6 +109,12 @@ Send the repository link and the video link with the submit link in your invitat
 Accuracy points come in steps, so a partial solution still earns points. Level 2 adds a bonus of 5.
 Working code you understand beats clever code you can't explain. Good luck.
 
-## Your notes
+## Project Notes
 
-_Write here._
+- Completed the AZ4C Campus Challenge – Level 2: Customer Complaints Analysis.
+- Implemented customer review classification for themes and sentiment.
+- Developed a weekly report to identify the top customer complaints.
+- Tested the solution successfully using pytest (4 tests passed).
+- Uploaded the completed project and source code to GitHub.
+
+**Status:** Assignment completed and uploaded successfully.
